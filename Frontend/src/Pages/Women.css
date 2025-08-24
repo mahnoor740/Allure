@@ -1,0 +1,345 @@
+/* General Reset + Base */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #faf8fd;
+}
+
+/* Layout Base */
+.women-page {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+.full-screen-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.4;
+}
+.content-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+header {
+  padding: 20px;
+  text-align: center;
+  color: rgb(48, 22, 57);
+  background-color: transparent;
+}
+header h1 {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  margin-top: 7px;
+}
+.cart {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #514675;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Grid System */
+.custom-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 90%;
+  margin: 0 auto;
+}
+.row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.row-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
+/* Image Blocks */
+.image-block {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Product Card - Clean & Final */
+.product-card {
+  background: rgba(255, 255, 255, 0.934);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #000000 !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.139);
+  transition: transform 0.2s ease;
+  width: 450px;
+  max-width: 100%;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-card:hover {
+  transform: scale(1.03);
+}
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 1.2rem;
+  font-family: 'Times New Roman', serif;
+  color: #000000;
+  padding-top: 10px;
+}
+
+/* Product Detail Panel */
+.detail-panel {
+  position: fixed;
+  top: 0;
+  left: 100%;
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(254, 247, 247);
+  display: flex;
+  flex-direction: row;
+  transition: left 0.4s ease;
+  z-index: 9999;
+  padding: 30px;
+  box-shadow: 0 0 50px rgba(219, 215, 220, 0.932);
+}
+
+.detail-panel.show {
+  left: 0;
+}
+.left-info {
+  flex: 1;
+  margin-left: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(232, 211, 167, 0.9), rgba(192, 161, 210, 0.9));
+  border-radius: 20px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 60px;
+  color: white;
+  font-family: 'Times New Roman', serif;
+}
+
+.left-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+}
+
+.left-text {
+  flex: 1;
+  text-align: center;
+}
+
+.left-img {
+  flex-shrink: 0;
+  
+}
+
+.left-img img {
+  width: 440px;
+  height: 530px;
+  object-fit: contain;
+  border-radius: round(12px);
+ 
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fefefe;
+}
+
+p {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #fff;
+  margin: 10px 0;
+}
+
+.allergy-line {
+  margin: 15px 0;
+  font-size: 1rem;
+  color: #fff;
+  font-style: italic;
+}
+
+.aesthetic-btn {
+  background: linear-gradient(135deg, #8e44ad, #514675);
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.aesthetic-btn:hover {
+  background: linear-gradient(135deg, #b9ace2, #8c7bc6);
+  transform: scale(1.05);
+}
+
+
+.aesthetic-btn:focus {
+  outline: none;
+}
+
+
+/* Half-screen Video Hero */
+.video-section-half {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+}
+.hero-video-half {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.video-overlay-half {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+}
+.video-overlay-half h1 {
+  font-size: 2.5rem;
+  font-family: 'Times New Roman', serif;
+  text-shadow: 2px 2px 8px black;
+  color:#fff
+}
+.video-overlay-half .cart {
+  margin-top: 10px;
+  background-color: #514675;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+}
+
+/* Layout Padding */
+.custom-layout {
+  padding: 40px 5% 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.cart {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #c6c3c0, #e7e1d7); /* beige gradient */
+  color: #3d3d3d;
+  font-weight: 600;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 999px; /* pill shape */
+  cursor: pointer;
+  z-index: 9999;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+  backdrop-filter: blur(8px);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.cart:hover {
+  transform: translateY(-2px) scale(1.05);
+  background: linear-gradient(135deg, #efe1cc, #d9c4a7); /* hover shade */
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+}
+.cart:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.image-block {
+  width: 100%; /* or adjust to your grid */
+  max-width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* so it doesn’t overflow */
+}
+
+.image-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes the image fill and crop nicely */
+  border-radius: 10px; /* optional, just for vibe */
+}
+
+.product-card h3 {
+  color: black !important;
+}
+.product-name {
+  color: black !important;
+  font-size: 1.2rem;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.product-card h3, .product-card .product-name {
+  color: black !important;
+}

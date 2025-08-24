@@ -1,0 +1,527 @@
+/* ========== GENERAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color : #ffffff;
+}
+
+/* ========== PAGE WRAPPER ========== */
+body, html {
+  height: 100%;
+}
+
+/* Flex container to hold sidebar + content */
+.admin-wrapper {
+  display: flex;
+  height: 100vh; /* Full screen height */
+  overflow: hidden;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: linear-gradient(to bottom, #00c9a7, #006473);
+  color: #ffffff;
+  padding: 30px 20px;
+  height: 100vh;
+  overflow-y: auto;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* ========== MAIN CONTENT ========== */
+.main-content {
+  flex-grow: 1;
+  background-color: #1b263b;
+  padding: 40px;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+
+/* ========== DASHBOARD TITLE ========== */
+.dash {
+  font-size: 2.9rem;
+  font-weight: 800;
+  font-family: 'Times New Roman', Times, serif;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ========== ADMIN WRAPPER LAYOUT ========== */
+
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 250px;
+  padding: 30px 20px;
+  background: linear-gradient(to bottom, #00c9a7, #006473);
+  color: #ffffff;
+}
+
+.sidebar h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  font-size: 15px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ========== MAIN CONTENT AREA ========== */
+.main-content {
+  flex-grow: 1;
+  padding: 40px;
+  background-color: #1b263b;
+}
+
+/* ========== DASHBOARD STATS CARDS ========== */
+.dashboard-stats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.stat-item {
+  flex: 1;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  background-color: #00c9a7; /* ← Teal for all */
+  box-shadow: 0 6px 12px rgba(74, 73, 73, 0.15);
+  transition: transform 0.3s ease;
+  background-color: #384b6c96;
+  font-size: 20px;
+}
+
+
+.stat-item:hover {/* ========== GENERAL RESET ========== */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+  }
+  
+  body {
+    font-family: 'Segoe UI', 'Inter', 'Roboto', sans-serif;
+    background-color: #1b263b;
+    color: #f0f0f0;
+    line-height: 1.5;
+  }
+  
+  /* ========== DASHBOARD TITLE ========== */
+  .dash {
+    font-size: 2.9rem;
+    font-weight: 800;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* ========== ADMIN WRAPPER LAYOUT ========== */
+  .admin-wrapper {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    color: #ffffff;
+  }
+  
+  /* ========== SIDEBAR ========== */
+  .sidebar {
+    width: 250px;
+    padding: 30px 20px;
+    background: linear-gradient(to bottom, #00c9a7, #006473);
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+  
+  .sidebar h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+  }
+  
+  .sidebar li {
+    font-size: 15px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .sidebar li:hover,
+  .sidebar li.active {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+  }
+  
+  /* ========== MAIN CONTENT AREA ========== */
+  .main-content {
+    flex-grow: 1;
+    padding: 40px;
+    background-color: #1b263b;
+    overflow-y: auto;
+  }
+  
+  /* ========== DASHBOARD STATS CARDS ========== */
+  .dashboard-stats {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+  
+  .stat-item {
+    flex: 1;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    background: linear-gradient(to bottom, #2a3b4c, #1e2b3a);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-size: 20px;
+    min-width: 200px;
+  }
+  
+  .stat-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 201, 167, 0.3);
+    background: linear-gradient(to bottom, #00c9a7, #006473);
+  }
+  
+  .stat-item h3 {
+    font-size: 28px;
+    color: #ffffff;
+  }
+  
+  .stat-item p {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  
+  /* ========== BUTTON STYLING ========== */
+  button {
+    background-color: #00c9a7;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #008f82;
+  }
+  
+  /* ========== FORMS & INPUTS ========== */
+  input, select {
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #2a3b4c;
+    color: #fff;
+    font-size: 14px;
+  }
+  
+  input:focus,
+  select:focus {
+    outline: none;
+    border: 1px solid #00c9a7;
+  }
+  
+  /* ========== TABLES ========== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 32px;
+  }
+  
+  th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #444;
+  }
+  
+  th {
+    background-color: #22334d;
+    color: #ffffff;
+  }
+  
+  td img {
+    border-radius: 6px;
+  }
+  
+  .highlight-row {
+    background-color: rgba(0, 201, 167, 0.1);
+  }
+  
+  /* ========== EDIT & ADD PANELS ========== */
+  .add-form,
+  .edit-panel {
+    background-color: #2d3e50;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border: 1px solid #00c9a7;
+    box-shadow: 0 0 10px rgba(0, 201, 167, 0.2);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  /* Add glowing effect on active edit */
+  .edit-panel.active {
+    box-shadow: 0 0 12px 2px rgba(0, 201, 167, 0.5);
+  }
+  
+  .input-field {
+    margin-bottom: 12px;
+    border-radius: 6px;
+    padding: 8px 12px;
+    background-color: #2a3b4c;
+    border: 1px solid #ccc;
+    color: white;
+  }
+  
+  .submit-btn {
+    margin-top: 10px;
+  }
+  
+  .cancel {
+    background-color: #a02f2f;
+  }
+  
+  .cancel:hover {
+    background-color: #812525;
+  }
+  
+  .delete {
+    background-color: #b02e2e;
+  }
+  
+  .delete:hover {
+    background-color: #8f1e1e;
+  }
+  
+  transform: translateY(-4px);
+  background: linear-gradient(to bottom, #00c9a7, #006473);
+}
+
+.stat-item h3 {
+  font-size: 28px;
+  color: #f2eeee;
+}
+
+.stat-item p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* ========== BUTTON STYLING ========== */
+button {
+  background-color: #00c9a7;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #008f82;
+}
+
+/* ========== FORMS & INPUTS ========== */
+input, select {
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #2a3b4c;
+  color: #fff;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border: 1px solid #00c9a7;
+}
+
+/* ========== TABLES ========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 32px;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #444;
+}
+
+th {
+  background-color: #22334d;
+  color: #ffffff;
+}
+
+td img {
+  border-radius: 6px;
+}
+
+.highlight-row {
+  background-color: rgba(0, 201, 167, 0.1);
+}
+
+/* ========== EDIT & ADD PANELS ========== */
+.add-form,
+.edit-panel {
+  background-color: #2d3e50;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.input-field {
+  margin-bottom: 12px;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background-color: #2a3b4c;
+  border: 1px solid #ccc;
+  color: white;
+}
+
+.submit-btn {
+  margin-top: 10px;
+}
+
+.cancel {
+  background-color: #a02f2f;
+}
+
+.cancel:hover {
+  background-color: #812525;
+}
+
+.delete {
+  background-color: #b02e2e;
+}
+
+.delete:hover {
+  background-color: #8f1e1e;
+}
+h1 {
+  color: #ffffff;
+}
+.main-content h1 {
+  color: #ffffff;
+}
+/* ========== ADD PERFUME FORM ========== */
+.add-form {
+  background-color: #2d3e50;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.add-form h3 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  text-align: center;
+  color: #ffffff;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  flex: 1 1 200px;
+  padding: 10px;
+  border: 1px solid #00c9a7;
+  border-radius: 8px;
+  background-color: #1b2a3d;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.input-field::placeholder {
+  color: #cccccc;
+}
+
+.submit-btn {
+  background-color: #00c9a7;
+  border: none;
+  color: #1b263b;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.custom-status-dropdown {
+  color: rgb(255, 255, 255) !important;
+  background-color: rgb(135, 134, 134) !important;
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+
+  /* Remove the default dropdown arrow */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: none;
+}
+
+/* Optional: hover effect */
+.custom-status-dropdown:hover {
+  background-color: #5a5959;
+}

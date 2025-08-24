@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  width: 100%;
+  height: 100%;
+  color: white;
+  overflow-x: hidden;
+
+}
+.nav-wrapper h1 {
+  color: white;
+}
+
+
+.landing {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  transition: opacity 0.1s ease-out;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.1);
+  z-index: 0;
+}
+
+.nav-wrapper {
+  width: 100%;
+  padding: 0 40px;
+  position: absolute;
+  font-family: 'Playfair Display', serif;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.custom-button,
+.login-button {
+  background: transparent;
+  border: none;
+  color: #ffffff; /* white text to match overlay/video */
+  font-size: 1rem;
+  /* fancy font vibe */
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.custom-button:hover,
+.login-button:hover {
+  opacity: 0.7;
+}
+
+
+.nav-buttons {
+  display: flex;
+  gap: 20px; /* Adjust the space between buttons */
+  align-items: center;
+}
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  position: relative;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}
+
+
+
+.hero-content {
+  z-index: 1;
+  margin-bottom:80px;
+  text-align: center;
+  position: absolute; /* fix this line */
+  top: 60%; /* push it a bit lower than center */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding-top: 0;  /* no need since we're using top % */
+
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 90px;
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  line-height: 1.2;
+  
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  font-family: 'Montserrat', sans-serif;
+  margin: 50px;
+}
+
+section {
+  padding: 80px 40px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.collection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.collection-text {
+  flex: 1;
+  min-width: 300px;
+
+}
+
+.collection-text h2 {
+  font-size: 2.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', serif;
+  font-weight:600;
+  line-height: 1.2;
+  margin-right:30px;
+  
+
+}
+
+.collection-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  font-family: 'Georgia', serif;
+  text-align:left;
+  margin-top:40px;
+}
+
+.collection-img {
+  flex: 1;
+  min-width: 300px;
+}
+
+.collection-img img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  padding: 40px;
+  background: #111;
+  color: #ccc;
+  text-align: center;
+}
+.shop-now-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #fff;
+  color: #514675;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 25px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.shop-now-btn:hover {
+  background-color: #ac9ce1;
+  color: #fff;
+}
+.coming-soon-text {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  background-color: #555;
+  color: white;
+  border-radius: 2rem; /* more rounded corners */
+  font-weight: bold;
+  font-size: 1.2rem; /* slightly larger text */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* optional subtle shadow */
+}
+.custom-button, .login-button {
+  padding: 0.6rem 1.5rem;
+  margin-left: 1rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid #fff;
+  border-radius: 2rem;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.custom-button:hover, .login-button:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+
